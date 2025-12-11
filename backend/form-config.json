@@ -1,0 +1,41 @@
+{
+  "title": "Sample Survey Form",
+  "description": "Please fill out this form",
+  "questions": [
+    {
+      "id": "name",
+      "type": "short-text",
+      "label": "What is your name?",
+      "required": true,
+      "placeholder": "Enter your name"
+    },
+    {
+      "id": "email",
+      "type": "short-text",
+      "label": "What is your email?",
+      "required": true,
+      "placeholder": "Enter your email"
+    },
+    {
+      "id": "favorite-color",
+      "type": "single-choice",
+      "label": "What is your favorite color?",
+      "required": true,
+      "options": [
+        "Red",
+        "Blue",
+        "Green",
+        "Yellow",
+        "Purple"
+      ]
+    },
+    {
+      "id": "feedback",
+      "type": "short-text",
+      "label": "Any additional feedback?",
+      "required": false,
+      "placeholder": "Enter your feedback (optional)"
+    }
+  ]
+}
+
